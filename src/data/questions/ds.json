@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "Which principle does a stack follow?",
+    "correct": "Last in, first out",
+    "wrong": [
+      "First in, first out",
+      "Smallest first",
+      "Random order"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which principle does a queue follow?",
+    "correct": "First in, first out",
+    "wrong": [
+      "Last in, first out",
+      "Largest first",
+      "Random order"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which operation adds an item to a stack?",
+    "correct": "Push",
+    "wrong": [
+      "Pop",
+      "Peek",
+      "Dequeue"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does each node of a singly linked list store?",
+    "correct": "Data and a link to the next node",
+    "wrong": [
+      "Data only",
+      "Two child links",
+      "An index and a key"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the time to read an array element by its index?",
+    "correct": "O(1)",
+    "wrong": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the top node of a tree called?",
+    "correct": "Root",
+    "wrong": [
+      "Leaf",
+      "Branch",
+      "Edge"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a node with no children called?",
+    "correct": "Leaf",
+    "wrong": [
+      "Root",
+      "Parent",
+      "Sibling"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How many children can a binary tree node have at most?",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "3",
+      "Unlimited"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which structure stores key and value pairs for fast lookup?",
+    "correct": "Hash table",
+    "wrong": [
+      "Stack",
+      "Queue",
+      "Linked list"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which structure do function calls use to keep track of returns?",
+    "correct": "Stack",
+    "wrong": [
+      "Queue",
+      "Graph",
+      "Heap tree"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which traversal of a binary search tree gives sorted order?",
+    "correct": "Inorder",
+    "wrong": [
+      "Preorder",
+      "Postorder",
+      "Level order"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is a collision in a hash table?",
+    "correct": "Two keys mapping to the same slot",
+    "wrong": [
+      "Two tables with the same size",
+      "A key with no value",
+      "A table with no space"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Where is the largest element in a max-heap?",
+    "correct": "At the root",
+    "wrong": [
+      "At the last leaf",
+      "In the left subtree",
+      "In the middle level"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the worst-case search time in an unbalanced binary search tree?",
+    "correct": "O(n)",
+    "wrong": [
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which structure is best for evaluating a postfix expression?",
+    "correct": "Stack",
+    "wrong": [
+      "Queue",
+      "Graph",
+      "Hash table"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the advantage of a circular queue over a simple array queue?",
+    "correct": "It reuses freed space",
+    "wrong": [
+      "It sorts its items",
+      "It has no size limit",
+      "It allows access by key"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a doubly linked list node have that a singly linked one does not?",
+    "correct": "A link to the previous node",
+    "wrong": [
+      "A link to the root",
+      "An array index",
+      "A hash value"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which graph representation suits a sparse graph?",
+    "correct": "Adjacency list",
+    "wrong": [
+      "Adjacency matrix",
+      "Stack of edges",
+      "Two-dimensional table"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the time to insert into a binary heap of n items?",
+    "correct": "O(log n)",
+    "wrong": [
+      "O(n)",
+      "O(n²)",
+      "O(n log n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How many edges does a tree with n nodes have?",
+    "correct": "n − 1",
+    "wrong": [
+      "n",
+      "n + 1",
+      "2n"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What balance factors may an AVL tree node have?",
+    "correct": "−1, 0 or 1",
+    "wrong": [
+      "0 only",
+      "Any value from −2 to 2",
+      "1 or 2"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which structure is commonly used for database indexes on disk?",
+    "correct": "B+ tree",
+    "wrong": [
+      "Stack",
+      "Singly linked list",
+      "Max-heap"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How many nodes does a perfect binary tree of height h have, if the root is at height 0?",
+    "correct": "2^(h+1) − 1",
+    "wrong": [
+      "2^h",
+      "2h + 1",
+      "h²"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the time to look up a word of length L in a trie?",
+    "correct": "O(L)",
+    "wrong": [
+      "O(L²)",
+      "O(1)",
+      "O(n log n)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which rotation fixes a left-left imbalance in an AVL tree?",
+    "correct": "A single right rotation",
+    "wrong": [
+      "A single left rotation",
+      "A left-right rotation",
+      "No rotation"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the main idea of separate chaining?",
+    "correct": "Each slot holds a list of items",
+    "wrong": [
+      "Each key is stored twice",
+      "Probing moves to the next slot",
+      "The table is sorted by key"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What colour is the root of a red-black tree by convention?",
+    "correct": "Black",
+    "wrong": [
+      "Red",
+      "Either, at random",
+      "It has no colour"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which two traversals uniquely determine a binary tree with distinct keys?",
+    "correct": "Inorder and preorder",
+    "wrong": [
+      "Preorder and level only",
+      "Postorder and preorder",
+      "Any single traversal"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the postfix form of A + B * C?",
+    "correct": "A B C * +",
+    "wrong": [
+      "A B + C *",
+      "+ A * B C",
+      "A B * C +"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "In a min-heap stored in an array from index 0, where is the left child of index i?",
+    "correct": "2i + 1",
+    "wrong": [
+      "2i",
+      "i + 1",
+      "2i + 2"
+    ]
+  }
+]

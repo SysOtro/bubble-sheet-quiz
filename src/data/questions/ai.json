@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "Who proposed the imitation game, now called the Turing test?",
+    "correct": "Alan Turing",
+    "wrong": [
+      "John McCarthy",
+      "Marvin Minsky",
+      "Claude Shannon"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Who is credited with coining the term \"artificial intelligence\"?",
+    "correct": "John McCarthy",
+    "wrong": [
+      "Alan Turing",
+      "Geoffrey Hinton",
+      "Ada Lovelace"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does an agent use to perceive its environment?",
+    "correct": "Sensors",
+    "wrong": [
+      "Actuators",
+      "Compilers",
+      "Databases"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does an agent use to act on its environment?",
+    "correct": "Actuators",
+    "wrong": [
+      "Sensors",
+      "Heuristics",
+      "Axioms"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which search explores all nodes at one depth before going deeper?",
+    "correct": "Breadth-first search",
+    "wrong": [
+      "Depth-first search",
+      "Hill climbing",
+      "A* search"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is natural language processing concerned with?",
+    "correct": "Human language",
+    "wrong": [
+      "Weather systems",
+      "Computer hardware",
+      "Image printing"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is computer vision concerned with?",
+    "correct": "Understanding images",
+    "wrong": [
+      "Writing music",
+      "Sorting numbers",
+      "Managing memory"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a heuristic?",
+    "correct": "A rule that estimates a good choice",
+    "wrong": [
+      "A proof that is always exact",
+      "A type of robot arm",
+      "A programming language"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is an expert system?",
+    "correct": "A program that uses expert knowledge rules",
+    "wrong": [
+      "A computer used only by experts",
+      "A very fast processor",
+      "A system for hiring staff"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which game did IBM's Deep Blue play against Garry Kasparov?",
+    "correct": "Chess",
+    "wrong": [
+      "Go",
+      "Poker",
+      "Checkers"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does A* search minimise at each step?",
+    "correct": "f(n) = g(n) + h(n)",
+    "wrong": [
+      "h(n) only",
+      "g(n) only",
+      "g(n) − h(n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What makes a heuristic admissible?",
+    "correct": "It never overestimates the cost",
+    "wrong": [
+      "It always equals the true cost",
+      "It never returns zero",
+      "It is always larger than the cost"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which algorithm is commonly used for two-player zero-sum games?",
+    "correct": "Minimax",
+    "wrong": [
+      "Dijkstra's",
+      "K-means",
+      "Apriori"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does alpha-beta pruning do?",
+    "correct": "Skips branches that cannot change the result",
+    "wrong": [
+      "Adds more branches to the tree",
+      "Changes the final minimax value",
+      "Removes the root node"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which data structure is used by depth-first search?",
+    "correct": "Stack",
+    "wrong": [
+      "Queue",
+      "Priority queue",
+      "Hash map"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is a common problem with hill climbing?",
+    "correct": "Getting stuck at a local maximum",
+    "wrong": [
+      "Needing infinite memory",
+      "Requiring labelled data",
+      "Always visiting every state"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does PEAS stand for in agent design?",
+    "correct": "Performance, Environment, Actuators, Sensors",
+    "wrong": [
+      "Planning, Execution, Action, Search",
+      "Program, Engine, Agent, System",
+      "Process, Event, Action, State"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which reasoning moves from facts towards a goal?",
+    "correct": "Forward chaining",
+    "wrong": [
+      "Backward chaining",
+      "Alpha-beta pruning",
+      "Backtracking"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a constraint satisfaction problem consist of?",
+    "correct": "Variables, domains and constraints",
+    "wrong": [
+      "Inputs, weights and outputs",
+      "Nodes, keys and pointers",
+      "Classes, objects and methods"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which kind of environment is chess with no clock?",
+    "correct": "Fully observable and deterministic",
+    "wrong": [
+      "Partially observable and random",
+      "Continuous and unknown",
+      "Partially observable and dynamic"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does uniform-cost search expand first?",
+    "correct": "The node with the lowest path cost",
+    "wrong": [
+      "The deepest node",
+      "The node with the lowest heuristic",
+      "The newest node"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What condition on a heuristic lets A* graph search avoid reopening nodes?",
+    "correct": "Consistency",
+    "wrong": [
+      "Randomness",
+      "Symmetry",
+      "Completeness"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which combination describes iterative deepening search?",
+    "correct": "DFS memory with BFS completeness",
+    "wrong": [
+      "BFS memory with DFS speed",
+      "A* memory with random choice",
+      "No memory and no goal test"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the best-case time of alpha-beta pruning with branching factor b and depth m?",
+    "correct": "O(b^(m/2))",
+    "wrong": [
+      "O(b^m)",
+      "O(bm)",
+      "O(m log b)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does simulated annealing allow that basic hill climbing does not?",
+    "correct": "Some moves to worse states",
+    "wrong": [
+      "Use of an objective function",
+      "Moves to neighbouring states",
+      "A final solution"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does arc consistency (AC-3) do in a constraint problem?",
+    "correct": "Removes values with no support in a neighbour",
+    "wrong": [
+      "Assigns random values to variables",
+      "Adds new variables",
+      "Sorts all the constraints"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which rule is the basis of theorem proving by refutation in clause form?",
+    "correct": "Resolution",
+    "wrong": [
+      "Interpolation",
+      "Regression",
+      "Convolution"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does a Bayesian network represent?",
+    "correct": "Conditional dependencies among variables",
+    "wrong": [
+      "The wiring between computers",
+      "Moves in a two-player game",
+      "A sorted list of rules"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the frame problem concern?",
+    "correct": "Representing what an action does not change",
+    "wrong": [
+      "Choosing a screen resolution",
+      "Speeding up image processing",
+      "Storing video efficiently"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "In a Markov decision process, what does the discount factor control?",
+    "correct": "The weight given to future rewards",
+    "wrong": [
+      "The number of actions",
+      "The size of the state space",
+      "The chance of each action"
+    ]
+  }
+]

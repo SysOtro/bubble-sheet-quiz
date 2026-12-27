@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does Big O notation usually describe?",
+    "correct": "An upper bound on growth",
+    "wrong": [
+      "The exact running time",
+      "The amount of code",
+      "The compiler speed"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the worst-case time complexity of linear search?",
+    "correct": "O(n)",
+    "wrong": [
+      "O(1)",
+      "O(log n)",
+      "O(n log n)"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What must be true of an array before binary search is used?",
+    "correct": "It is sorted",
+    "wrong": [
+      "It has an even length",
+      "It has no duplicates",
+      "It holds only integers"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the time complexity of binary search?",
+    "correct": "O(log n)",
+    "wrong": [
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which sorting algorithm repeatedly swaps adjacent elements?",
+    "correct": "Bubble sort",
+    "wrong": [
+      "Merge sort",
+      "Heap sort",
+      "Counting sort"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which design technique does merge sort use?",
+    "correct": "Divide and conquer",
+    "wrong": [
+      "Greedy",
+      "Backtracking",
+      "Branch and bound"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which algorithm finds shortest paths from one source when weights are non-negative?",
+    "correct": "Dijkstra's",
+    "wrong": [
+      "Kruskal's",
+      "Prim's",
+      "Huffman's"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which data structure does breadth-first search use?",
+    "correct": "Queue",
+    "wrong": [
+      "Stack",
+      "Heap",
+      "Hash table"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which complexity grows fastest as n increases?",
+    "correct": "O(2ⁿ)",
+    "wrong": [
+      "O(n²)",
+      "O(n log n)",
+      "O(n³)"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a greedy algorithm do at each step?",
+    "correct": "Makes the best local choice",
+    "wrong": [
+      "Tries every possible choice",
+      "Undoes its last choice",
+      "Picks a random choice"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the worst-case time complexity of quicksort?",
+    "correct": "O(n²)",
+    "wrong": [
+      "O(n log n)",
+      "O(n)",
+      "O(log n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the solution of T(n) = 2T(n/2) + n?",
+    "correct": "Θ(n log n)",
+    "wrong": [
+      "Θ(n)",
+      "Θ(n²)",
+      "Θ(log n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which two properties suggest using dynamic programming?",
+    "correct": "Overlapping subproblems and optimal substructure",
+    "wrong": [
+      "Sorted input and unique keys",
+      "Randomness and recursion",
+      "Small input and constant space"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which notation gives a tight bound?",
+    "correct": "Θ (Theta)",
+    "wrong": [
+      "O (Big O)",
+      "Ω (Omega)",
+      "o (little o)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which problem is solved optimally by a greedy method?",
+    "correct": "Fractional knapsack",
+    "wrong": [
+      "0/1 knapsack",
+      "Travelling salesman",
+      "Longest common subsequence"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does Kruskal's algorithm build?",
+    "correct": "A minimum spanning tree",
+    "wrong": [
+      "A shortest path tree",
+      "A binary search tree",
+      "A maximum flow"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which structure helps Kruskal's algorithm detect cycles?",
+    "correct": "Disjoint set (union-find)",
+    "wrong": [
+      "Stack",
+      "Circular queue",
+      "Trie"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which algorithm can handle negative edge weights?",
+    "correct": "Bellman-Ford",
+    "wrong": [
+      "Dijkstra's",
+      "Prim's",
+      "Breadth-first search"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the time complexity of building a heap from n items bottom-up?",
+    "correct": "O(n)",
+    "wrong": [
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is memoization?",
+    "correct": "Storing results of subproblems for reuse",
+    "wrong": [
+      "Removing recursion from a program",
+      "Sorting data before searching",
+      "Splitting input into equal halves"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the lower bound for comparison-based sorting in the worst case?",
+    "correct": "Ω(n log n)",
+    "wrong": [
+      "Ω(n)",
+      "Ω(n²)",
+      "Ω(log n)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the running time of the Floyd-Warshall algorithm on V vertices?",
+    "correct": "O(V³)",
+    "wrong": [
+      "O(V²)",
+      "O(V log V)",
+      "O(V⁴)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the solution of T(n) = 7T(n/2) + n², as in Strassen's method?",
+    "correct": "Θ(n^log₂7)",
+    "wrong": [
+      "Θ(n³)",
+      "Θ(n² log n)",
+      "Θ(n²)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is true if any NP-complete problem is solved in polynomial time?",
+    "correct": "P = NP",
+    "wrong": [
+      "P is empty",
+      "NP = EXPTIME",
+      "All problems are decidable"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the running time of the dynamic programming solution to 0/1 knapsack with n items and capacity W?",
+    "correct": "O(nW)",
+    "wrong": [
+      "O(n + W)",
+      "O(n log W)",
+      "O(n²)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How is a problem shown to be NP-hard?",
+    "correct": "Reduce a known NP-hard problem to it",
+    "wrong": [
+      "Reduce it to a sorting problem",
+      "Find a polynomial algorithm for it",
+      "Show it has exponential output"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the amortized cost of appending to an array that doubles when full?",
+    "correct": "O(1)",
+    "wrong": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which algorithm searches for a pattern using a prefix (failure) function?",
+    "correct": "Knuth-Morris-Pratt",
+    "wrong": [
+      "Rabin-Karp",
+      "Naive matching",
+      "Huffman coding"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the running time of longest common subsequence for strings of length m and n using dynamic programming?",
+    "correct": "O(mn)",
+    "wrong": [
+      "O(m + n)",
+      "O(2ᵐ)",
+      "O(m log n)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which case of the Master theorem applies to T(n) = 4T(n/2) + n?",
+    "correct": "Θ(n²), the leaves dominate",
+    "wrong": [
+      "Θ(n log n), all levels are equal",
+      "Θ(n), the root dominates",
+      "The theorem does not apply"
+    ]
+  }
+]

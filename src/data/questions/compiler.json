@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does a compiler do?",
+    "correct": "Translates source code to a target language",
+    "wrong": [
+      "Edits source code for the user",
+      "Runs code line by line only",
+      "Stores source code online"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which is the first phase of a compiler?",
+    "correct": "Lexical analysis",
+    "wrong": [
+      "Code generation",
+      "Optimization",
+      "Semantic analysis"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a lexical analyser produce?",
+    "correct": "Tokens",
+    "wrong": [
+      "Parse trees",
+      "Machine code",
+      "Error-free programs"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is another name for the syntax analysis phase?",
+    "correct": "Parsing",
+    "wrong": [
+      "Scanning",
+      "Linking",
+      "Loading"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a parser commonly build?",
+    "correct": "A parse tree",
+    "wrong": [
+      "A hash function",
+      "A web page",
+      "A binary heap"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a symbol table store?",
+    "correct": "Information about identifiers",
+    "wrong": [
+      "Pictures of symbols",
+      "Compiled programs",
+      "Keyboard shortcuts"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which program executes code line by line without producing a separate executable?",
+    "correct": "Interpreter",
+    "wrong": [
+      "Assembler",
+      "Linker",
+      "Loader"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which of these is a lexical analyser generator?",
+    "correct": "Lex",
+    "wrong": [
+      "Yacc",
+      "Git",
+      "Make"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which phase improves code without changing its meaning?",
+    "correct": "Code optimization",
+    "wrong": [
+      "Lexical analysis",
+      "Syntax analysis",
+      "Loading"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which of these is usually ignored by a lexical analyser?",
+    "correct": "Whitespace",
+    "wrong": [
+      "Keywords",
+      "Identifiers",
+      "Operators"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which notation describes the patterns of tokens?",
+    "correct": "Regular expressions",
+    "wrong": [
+      "Context-free grammars",
+      "Flowcharts",
+      "Truth tables"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which notation describes the syntax of most programming languages?",
+    "correct": "Context-free grammar",
+    "wrong": [
+      "Regular expression",
+      "Turing machine",
+      "Decision table"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which machine recognises regular languages?",
+    "correct": "Finite automaton",
+    "wrong": [
+      "Pushdown automaton only",
+      "Turing machine only",
+      "Stack machine only"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which phase checks for type errors?",
+    "correct": "Semantic analysis",
+    "wrong": [
+      "Lexical analysis",
+      "Syntax analysis",
+      "Code generation"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What makes a grammar ambiguous?",
+    "correct": "A string with more than one parse tree",
+    "wrong": [
+      "A rule with no terminals",
+      "More than ten rules",
+      "A missing start symbol"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which parser works from the start symbol down to the input?",
+    "correct": "Top-down",
+    "wrong": [
+      "Bottom-up",
+      "Shift-reduce",
+      "LALR"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which grammar feature causes a recursive-descent parser to loop forever?",
+    "correct": "Left recursion",
+    "wrong": [
+      "Right recursion",
+      "Terminals",
+      "A start symbol"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is three-address code?",
+    "correct": "An intermediate representation",
+    "wrong": [
+      "A final executable",
+      "A type of token",
+      "A memory chip"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does Yacc generate?",
+    "correct": "A parser",
+    "wrong": [
+      "A scanner",
+      "A linker",
+      "An editor"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does constant folding do?",
+    "correct": "Computes constant expressions at compile time",
+    "wrong": [
+      "Moves constants to a file",
+      "Renames all constants",
+      "Deletes every variable"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which parser class is the most powerful of these?",
+    "correct": "LR(1)",
+    "wrong": [
+      "LL(1)",
+      "SLR(1)",
+      "LALR(1)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the first \"L\" in LL(1) stand for?",
+    "correct": "Left-to-right scanning",
+    "wrong": [
+      "Leftmost derivation",
+      "Lookahead",
+      "Linear time"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does an LR parser reduce at each reduction step?",
+    "correct": "A handle",
+    "wrong": [
+      "A comment",
+      "A register",
+      "A prefix of keywords"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which conflict occurs when a parser can either shift or reduce?",
+    "correct": "Shift-reduce conflict",
+    "wrong": [
+      "Reduce-reduce conflict",
+      "Type conflict",
+      "Name conflict"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which conversion uses subset construction?",
+    "correct": "NFA to DFA",
+    "wrong": [
+      "DFA to grammar",
+      "Grammar to parse tree",
+      "Tokens to machine code"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which problem is register allocation often modelled as?",
+    "correct": "Graph colouring",
+    "wrong": [
+      "Shortest path",
+      "Knapsack",
+      "Matrix chain"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is a basic block?",
+    "correct": "Straight-line code with one entry and one exit",
+    "wrong": [
+      "A loop with no body",
+      "A function without parameters",
+      "A block of comments"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does left factoring remove?",
+    "correct": "Common prefixes in productions",
+    "wrong": [
+      "All recursion",
+      "Unused variables",
+      "Extra whitespace"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does FOLLOW(A) contain?",
+    "correct": "Terminals that can appear right after A",
+    "wrong": [
+      "Terminals that can begin A",
+      "All productions of A",
+      "Non-terminals inside A"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "In SSA form, how many times is each variable assigned?",
+    "correct": "Exactly once",
+    "wrong": [
+      "At least twice",
+      "Never",
+      "Any number of times"
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does HTML stand for?",
+    "correct": "HyperText Markup Language",
+    "wrong": [
+      "HyperText Machine Language",
+      "High Transfer Markup Language",
+      "Home Tool Markup Language"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which HTML tag creates a hyperlink?",
+    "correct": "<a>",
+    "wrong": [
+      "<link>",
+      "<href>",
+      "<url>"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which CSS property changes the colour of text?",
+    "correct": "color",
+    "wrong": [
+      "font-color",
+      "text-style",
+      "foreground"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which keyword declares a variable that cannot be reassigned?",
+    "correct": "const",
+    "wrong": [
+      "let",
+      "var",
+      "static"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which array method returns a new array by transforming every item?",
+    "correct": "map()",
+    "wrong": [
+      "filter()",
+      "find()",
+      "forEach()"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is JSX?",
+    "correct": "A syntax for writing HTML-like markup in JavaScript",
+    "wrong": [
+      "A database query language used with React",
+      "A CSS framework made for React",
+      "A tool for deploying React apps"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How does a parent component pass data to a child component?",
+    "correct": "Through props",
+    "wrong": [
+      "Through useState",
+      "Through the URL only",
+      "Through CSS classes"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which hook adds state to a function component?",
+    "correct": "useState",
+    "wrong": [
+      "useEffect",
+      "useContext",
+      "useRef"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which operator compares both value and type in JavaScript?",
+    "correct": "===",
+    "wrong": [
+      "==",
+      "=",
+      "=>"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which CSS layout mode places items along a single row or column?",
+    "correct": "Flexbox",
+    "wrong": [
+      "Float",
+      "Position",
+      "Overflow"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does the array method find() return when nothing matches?",
+    "correct": "undefined",
+    "wrong": [
+      "null",
+      "-1",
+      "An empty array"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Why does React need a key on each item in a list?",
+    "correct": "To identify which items changed, were added or were removed",
+    "wrong": [
+      "To sort the list in alphabetical order",
+      "To encrypt the data held in each item",
+      "To apply a different style to each item"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "When does an effect with an empty dependency array run?",
+    "correct": "After the component first mounts",
+    "wrong": [
+      "After every render",
+      "Before the first render",
+      "Only when state changes"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is a controlled input in React?",
+    "correct": "An input whose value is set by React state",
+    "wrong": [
+      "An input that accepts only numbers",
+      "An input that is disabled by default",
+      "An input that has no change handler"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What problem does the Context API solve?",
+    "correct": "Passing props through many levels of components",
+    "wrong": [
+      "Making network requests run faster",
+      "Styling components without any CSS",
+      "Storing data permanently on a server"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does the spread operator do in [...items, newItem]?",
+    "correct": "Copies the items into a new array and adds one more",
+    "wrong": [
+      "Adds the new item to the original array",
+      "Removes duplicate items from the array",
+      "Joins the items together into one string"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which HTTP status code means the resource was not found?",
+    "correct": "404",
+    "wrong": [
+      "200",
+      "301",
+      "500"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does response.json() return after a fetch call?",
+    "correct": "A promise",
+    "wrong": [
+      "A string",
+      "A plain array",
+      "An event"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which component changes the page without a full reload in React Router?",
+    "correct": "<Link>",
+    "wrong": [
+      "<a>",
+      "<Page>",
+      "<Href>"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which CSS feature applies styles only at certain screen widths?",
+    "correct": "Media queries",
+    "wrong": [
+      "Pseudo-classes",
+      "Keyframes",
+      "Custom properties"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does typeof null return in JavaScript?",
+    "correct": "\"object\"",
+    "wrong": [
+      "\"null\"",
+      "\"undefined\"",
+      "\"boolean\""
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "When does React run the function returned from an effect?",
+    "correct": "Before the effect runs again and when the component unmounts",
+    "wrong": [
+      "Only when the browser tab is closed",
+      "Before the component renders for the first time",
+      "Each time a prop is read by the component"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is a closure in JavaScript?",
+    "correct": "A function that remembers variables from where it was created",
+    "wrong": [
+      "A method that ends the running of a loop early",
+      "An object that can no longer be modified",
+      "A block of code that catches thrown errors"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which runs first after the current code finishes?",
+    "correct": "A resolved promise's then() callback",
+    "wrong": [
+      "A setTimeout() callback with 0 ms",
+      "A setInterval() callback with 0 ms",
+      "A click handler for a later click"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Why use setCount(c => c + 1) instead of setCount(count + 1)?",
+    "correct": "It uses the latest state when updates are queued",
+    "wrong": [
+      "It stops the component from rendering again",
+      "It saves the value in browser storage",
+      "It makes the state update synchronous"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does fetch() do when the server replies with a 404?",
+    "correct": "It resolves, with response.ok set to false",
+    "wrong": [
+      "It rejects with a network error",
+      "It retries the request once",
+      "It returns null instead of a response"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does useMemo cache between renders?",
+    "correct": "The result of a calculation",
+    "wrong": [
+      "The rendered DOM of a page",
+      "The response of every fetch call",
+      "The props of the parent component"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the value of [1, 2, 3].includes('2')?",
+    "correct": "false",
+    "wrong": [
+      "true",
+      "undefined",
+      "1"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which selector has the highest specificity?",
+    "correct": "#menu",
+    "wrong": [
+      ".menu .item",
+      "nav ul li a",
+      "a:hover"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does Object.freeze() leave unprotected?",
+    "correct": "Objects nested inside the frozen object",
+    "wrong": [
+      "Top-level property values",
+      "Adding new top-level properties",
+      "Deleting top-level properties"
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does supervised learning need?",
+    "correct": "Labelled data",
+    "wrong": [
+      "No data",
+      "Only images",
+      "A human player"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which task predicts a continuous number?",
+    "correct": "Regression",
+    "wrong": [
+      "Classification",
+      "Clustering",
+      "Tokenization"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which task assigns an item to a category?",
+    "correct": "Classification",
+    "wrong": [
+      "Regression",
+      "Normalization",
+      "Compression"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which is an unsupervised learning algorithm?",
+    "correct": "K-means",
+    "wrong": [
+      "Linear regression",
+      "Logistic regression",
+      "Naive Bayes"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a feature?",
+    "correct": "An input variable",
+    "wrong": [
+      "The final prediction",
+      "A bug in the model",
+      "A training error"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the test set used for?",
+    "correct": "Checking performance on unseen data",
+    "wrong": [
+      "Updating the weights",
+      "Collecting more labels",
+      "Choosing the programming language"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is overfitting?",
+    "correct": "Doing well on training data but poorly on new data",
+    "wrong": [
+      "Doing poorly on all data",
+      "Training with too little time",
+      "Using too few features"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Spam detection is an example of which task?",
+    "correct": "Classification",
+    "wrong": [
+      "Regression",
+      "Clustering",
+      "Dimensionality reduction"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "In reinforcement learning, what does an agent try to maximise?",
+    "correct": "Total reward",
+    "wrong": [
+      "Number of labels",
+      "Training error",
+      "Dataset size"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which Python library is widely used for classic machine learning?",
+    "correct": "scikit-learn",
+    "wrong": [
+      "Flask",
+      "Tkinter",
+      "Pygame"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does gradient descent do?",
+    "correct": "Moves parameters to reduce the loss",
+    "wrong": [
+      "Adds more training examples",
+      "Sorts the training data",
+      "Removes missing values"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does precision measure?",
+    "correct": "Share of predicted positives that are correct",
+    "wrong": [
+      "Share of actual positives that are found",
+      "Share of all data that is negative",
+      "Speed of the prediction"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does recall measure?",
+    "correct": "Share of actual positives that are found",
+    "wrong": [
+      "Share of predicted positives that are correct",
+      "Total number of predictions",
+      "Average size of the error"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the output range of the sigmoid function?",
+    "correct": "Between 0 and 1",
+    "wrong": [
+      "Between −1 and 1",
+      "Any real number",
+      "Zero and above"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does k mean in k-nearest neighbours?",
+    "correct": "Number of neighbours considered",
+    "wrong": [
+      "Number of features",
+      "Number of training rounds",
+      "Number of clusters formed"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is k-fold cross-validation used for?",
+    "correct": "Estimating performance more reliably",
+    "wrong": [
+      "Making training data larger",
+      "Removing outliers",
+      "Encrypting the dataset"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which method reduces the number of features while keeping most variance?",
+    "correct": "Principal component analysis",
+    "wrong": [
+      "K-nearest neighbours",
+      "Decision tree",
+      "Gradient boosting"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a random forest combine?",
+    "correct": "Many decision trees",
+    "wrong": [
+      "Many linear equations",
+      "Many neural networks",
+      "Many clusters"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What happens if the learning rate is too high?",
+    "correct": "Training may overshoot or diverge",
+    "wrong": [
+      "Training always finishes perfectly",
+      "The model has fewer parameters",
+      "The dataset becomes smaller"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a confusion matrix show?",
+    "correct": "Predicted classes against actual classes",
+    "wrong": [
+      "Correlation between all features",
+      "Weights in each layer",
+      "Training time for each epoch"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does L1 regularisation tend to produce?",
+    "correct": "Weights that are exactly zero",
+    "wrong": [
+      "Larger weights",
+      "Equal weights",
+      "Negative weights only"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does high bias usually lead to?",
+    "correct": "Underfitting",
+    "wrong": [
+      "Overfitting",
+      "Data leakage",
+      "Faster convergence"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which algorithm computes gradients in a neural network?",
+    "correct": "Backpropagation",
+    "wrong": [
+      "Apriori",
+      "PageRank",
+      "Bubble sort"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the kernel trick let a support vector machine do?",
+    "correct": "Separate data in a higher-dimensional space",
+    "wrong": [
+      "Train without any data",
+      "Remove the need for a margin",
+      "Label data automatically"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which loss is standard for multi-class classification with softmax?",
+    "correct": "Cross-entropy",
+    "wrong": [
+      "Mean squared error",
+      "Hinge distance",
+      "Absolute error"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How does boosting build its models?",
+    "correct": "One after another, correcting earlier errors",
+    "wrong": [
+      "All at once on random samples",
+      "By merging clusters",
+      "By removing features at random"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Why is ReLU often preferred to sigmoid in deep hidden layers?",
+    "correct": "It reduces vanishing gradients",
+    "wrong": [
+      "It always outputs probabilities",
+      "It has no zero values",
+      "It removes the need for training"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does dropout do during training?",
+    "correct": "Turns off random units",
+    "wrong": [
+      "Deletes random labels",
+      "Lowers the image size",
+      "Stops training early"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What assumption does naive Bayes make?",
+    "correct": "Features are independent given the class",
+    "wrong": [
+      "All classes have equal size",
+      "Data is linearly separable",
+      "Features have the same mean"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is data leakage?",
+    "correct": "Test information influencing training",
+    "wrong": [
+      "Losing files from the disk",
+      "Having too many features",
+      "Publishing the model's code"
+    ]
+  }
+]

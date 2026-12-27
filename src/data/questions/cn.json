@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does LAN stand for?",
+    "correct": "Local Area Network",
+    "wrong": [
+      "Large Access Node",
+      "Linked Area Name",
+      "Long Antenna Network"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which device forwards packets between different networks?",
+    "correct": "Router",
+    "wrong": [
+      "Hub",
+      "Repeater",
+      "Monitor"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How many layers does the OSI model have?",
+    "correct": "7",
+    "wrong": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does IP stand for?",
+    "correct": "Internet Protocol",
+    "wrong": [
+      "Internal Program",
+      "Input Port",
+      "Internet Password"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How many bits are in an IPv4 address?",
+    "correct": "32",
+    "wrong": [
+      "64",
+      "128",
+      "16"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does DNS do?",
+    "correct": "Translates domain names to IP addresses",
+    "wrong": [
+      "Encrypts web pages",
+      "Assigns physical addresses",
+      "Blocks unwanted email"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which topology connects every device to one central device?",
+    "correct": "Star",
+    "wrong": [
+      "Ring",
+      "Bus",
+      "Mesh"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which protocol is used to load web pages?",
+    "correct": "HTTP",
+    "wrong": [
+      "SMTP",
+      "FTP",
+      "SSH"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which medium carries data as light?",
+    "correct": "Fibre optic cable",
+    "wrong": [
+      "Coaxial cable",
+      "Twisted pair",
+      "Copper wire"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which network covers the largest area?",
+    "correct": "WAN",
+    "wrong": [
+      "LAN",
+      "PAN",
+      "MAN"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which transport protocol guarantees ordered delivery?",
+    "correct": "TCP",
+    "wrong": [
+      "UDP",
+      "IP",
+      "ICMP"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "At which OSI layer does IP work?",
+    "correct": "Network",
+    "wrong": [
+      "Transport",
+      "Data link",
+      "Session"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How long is a MAC address?",
+    "correct": "48 bits",
+    "wrong": [
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which protocol gives devices an IP address automatically?",
+    "correct": "DHCP",
+    "wrong": [
+      "DNS",
+      "ARP",
+      "FTP"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the default port for HTTPS?",
+    "correct": "443",
+    "wrong": [
+      "80",
+      "21",
+      "25"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does ARP do?",
+    "correct": "Finds the MAC address for an IP address",
+    "wrong": [
+      "Finds the IP address for a name",
+      "Sends email between servers",
+      "Chooses the shortest route"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which messages set up a TCP connection?",
+    "correct": "SYN, SYN-ACK, ACK",
+    "wrong": [
+      "GET, POST, PUT",
+      "HELLO, READY, GO",
+      "REQ, RES, END"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which tool uses ICMP echo requests to test reachability?",
+    "correct": "ping",
+    "wrong": [
+      "telnet",
+      "ftp",
+      "ssh"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How many usable host addresses does a /24 IPv4 network have?",
+    "correct": "254",
+    "wrong": [
+      "256",
+      "255",
+      "128"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a switch use to forward frames?",
+    "correct": "MAC addresses",
+    "wrong": [
+      "Domain names",
+      "Port numbers",
+      "URLs"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the subnet mask for /26?",
+    "correct": "255.255.255.192",
+    "wrong": [
+      "255.255.255.128",
+      "255.255.255.224",
+      "255.255.255.0"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which algorithm does OSPF use to find routes?",
+    "correct": "Dijkstra's",
+    "wrong": [
+      "Bellman-Ford",
+      "Kruskal's",
+      "Prim's"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which protocol handles routing between autonomous systems on the internet?",
+    "correct": "BGP",
+    "wrong": [
+      "RIP",
+      "OSPF",
+      "ARP"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How many bits are in an IPv6 address?",
+    "correct": "128",
+    "wrong": [
+      "64",
+      "32",
+      "256"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which method did classic shared Ethernet use to handle collisions?",
+    "correct": "CSMA/CD",
+    "wrong": [
+      "CSMA/CA",
+      "Token passing",
+      "Polling"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does TCP slow start change over time?",
+    "correct": "The congestion window",
+    "wrong": [
+      "The IP address",
+      "The maximum segment size",
+      "The port number"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What stops an IP packet from looping forever?",
+    "correct": "The time-to-live field",
+    "wrong": [
+      "The checksum",
+      "The source address",
+      "The header length"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does NAT commonly do?",
+    "correct": "Maps private addresses to a public one",
+    "wrong": [
+      "Converts names to addresses",
+      "Encrypts every packet",
+      "Detects damaged frames"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which routing protocol treats 16 hops as unreachable?",
+    "correct": "RIP",
+    "wrong": [
+      "OSPF",
+      "BGP",
+      "EIGRP"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "In Go-Back-N, what is resent after a lost frame?",
+    "correct": "That frame and all sent after it",
+    "wrong": [
+      "Only the lost frame",
+      "Only the last frame",
+      "The whole file"
+    ]
+  }
+]

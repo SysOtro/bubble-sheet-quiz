@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does ICT stand for?",
+    "correct": "Information and Communication Technology",
+    "wrong": [
+      "Internal Computer Terminal",
+      "Internet Control Tool",
+      "Integrated Circuit Testing"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does CPU stand for?",
+    "correct": "Central Processing Unit",
+    "wrong": [
+      "Computer Power Unit",
+      "Central Program Utility",
+      "Control Panel Unit"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which of these is an input device?",
+    "correct": "Keyboard",
+    "wrong": [
+      "Monitor",
+      "Printer",
+      "Speaker"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which of these is an output device?",
+    "correct": "Printer",
+    "wrong": [
+      "Mouse",
+      "Scanner",
+      "Microphone"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How many bits are in one byte?",
+    "correct": "8",
+    "wrong": [
+      "4",
+      "16",
+      "10"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which memory loses its data when the power is off?",
+    "correct": "RAM",
+    "wrong": [
+      "ROM",
+      "Hard disk",
+      "USB flash drive"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which of these is an operating system?",
+    "correct": "Linux",
+    "wrong": [
+      "Microsoft Word",
+      "Google Chrome",
+      "Photoshop"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does WWW stand for?",
+    "correct": "World Wide Web",
+    "wrong": [
+      "Wide Work Web",
+      "World Web Window",
+      "Web Wide World"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which program is used to view websites?",
+    "correct": "Web browser",
+    "wrong": [
+      "Spreadsheet",
+      "Compiler",
+      "Device driver"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which software type is a spreadsheet program?",
+    "correct": "Application software",
+    "wrong": [
+      "System software",
+      "Firmware",
+      "Hardware"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the decimal value of binary 1010?",
+    "correct": "10",
+    "wrong": [
+      "8",
+      "12",
+      "5"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which unit is the largest?",
+    "correct": "Terabyte",
+    "wrong": [
+      "Gigabyte",
+      "Megabyte",
+      "Kilobyte"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does an SSD use to store data?",
+    "correct": "Flash memory",
+    "wrong": [
+      "Magnetic platters",
+      "Laser-read discs",
+      "Punched cards"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the main job of an operating system?",
+    "correct": "Managing hardware and software resources",
+    "wrong": [
+      "Designing web pages",
+      "Writing documents",
+      "Blocking all email"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is phishing?",
+    "correct": "Tricking people into giving private information",
+    "wrong": [
+      "Making backup copies",
+      "Speeding up a network",
+      "Repairing a hard disk"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does HTTPS add to HTTP?",
+    "correct": "Encryption",
+    "wrong": [
+      "Larger pages",
+      "Free hosting",
+      "Offline access"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is cloud computing?",
+    "correct": "Using computing services over the internet",
+    "wrong": [
+      "Storing files only on a USB drive",
+      "Predicting the weather",
+      "Connecting computers without power"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a compiler do?",
+    "correct": "Translates source code into a lower-level form",
+    "wrong": [
+      "Runs antivirus scans",
+      "Stores web pages",
+      "Connects to a printer"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which number system uses digits 0-9 and letters A-F?",
+    "correct": "Hexadecimal",
+    "wrong": [
+      "Binary",
+      "Octal",
+      "Decimal"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does ALU stand for?",
+    "correct": "Arithmetic Logic Unit",
+    "wrong": [
+      "Automatic Load Unit",
+      "Access Line Utility",
+      "Array Logic Unit"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the hexadecimal form of decimal 255?",
+    "correct": "FF",
+    "wrong": [
+      "F0",
+      "EE",
+      "100"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which component held the main electronic role in first-generation computers?",
+    "correct": "Vacuum tubes",
+    "wrong": [
+      "Transistors",
+      "Integrated circuits",
+      "Microprocessors"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How many different values can 8 bits represent?",
+    "correct": "256",
+    "wrong": [
+      "128",
+      "255",
+      "512"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which memory is closest in speed to the CPU registers?",
+    "correct": "L1 cache",
+    "wrong": [
+      "RAM",
+      "SSD",
+      "Hard disk"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does virtual memory do?",
+    "correct": "Uses disk space to extend main memory",
+    "wrong": [
+      "Adds a second processor",
+      "Speeds up the network",
+      "Stores files in the cloud"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which law observed that transistor counts double about every two years?",
+    "correct": "Moore's law",
+    "wrong": [
+      "Ohm's law",
+      "Amdahl's law",
+      "Murphy's law"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How many bits does standard ASCII use for each character?",
+    "correct": "7",
+    "wrong": [
+      "4",
+      "16",
+      "32"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which malware spreads by itself across networks without a host file?",
+    "correct": "Worm",
+    "wrong": [
+      "Trojan",
+      "Adware",
+      "Spyware"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the decimal value of binary 11011?",
+    "correct": "27",
+    "wrong": [
+      "25",
+      "29",
+      "23"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which kind of software lets users view and change its source code?",
+    "correct": "Open source",
+    "wrong": [
+      "Shareware",
+      "Proprietary",
+      "Trial version"
+    ]
+  }
+]

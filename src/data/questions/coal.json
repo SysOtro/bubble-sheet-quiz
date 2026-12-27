@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does ALU stand for?",
+    "correct": "Arithmetic Logic Unit",
+    "wrong": [
+      "Address Load Unit",
+      "Automatic Logic Utility",
+      "Array Load Unit"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What tool converts assembly language into machine code?",
+    "correct": "Assembler",
+    "wrong": [
+      "Compiler",
+      "Interpreter",
+      "Linker"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a register?",
+    "correct": "Fast storage inside the CPU",
+    "wrong": [
+      "A file on the hard disk",
+      "A type of monitor",
+      "A list of programs"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which x86 instruction copies data?",
+    "correct": "MOV",
+    "wrong": [
+      "ADD",
+      "JMP",
+      "CMP"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which x86 instruction adds two values?",
+    "correct": "ADD",
+    "wrong": [
+      "SUB",
+      "MOV",
+      "INC"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which part of the CPU directs its operations?",
+    "correct": "Control unit",
+    "wrong": [
+      "ALU",
+      "Cache",
+      "Data bus"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which number system does a CPU use internally?",
+    "correct": "Binary",
+    "wrong": [
+      "Decimal",
+      "Octal",
+      "Roman"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "How many bits does the AX register hold?",
+    "correct": "16",
+    "wrong": [
+      "8",
+      "32",
+      "64"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does the address bus carry?",
+    "correct": "Memory addresses",
+    "wrong": [
+      "Electrical power",
+      "Program names",
+      "Screen colours"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What symbol starts a comment in MASM and NASM?",
+    "correct": ";",
+    "wrong": [
+      "#",
+      "//",
+      "--"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which register holds the address of the next instruction in 32-bit x86?",
+    "correct": "EIP",
+    "wrong": [
+      "EAX",
+      "ESP",
+      "EBX"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does the PUSH instruction do to ESP in 32-bit code with a 4-byte value?",
+    "correct": "Decreases it by 4",
+    "wrong": [
+      "Increases it by 4",
+      "Sets it to zero",
+      "Leaves it unchanged"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which flag is set when a result is zero?",
+    "correct": "ZF",
+    "wrong": [
+      "CF",
+      "SF",
+      "OF"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which instruction compares two values by subtracting without storing the result?",
+    "correct": "CMP",
+    "wrong": [
+      "SUB",
+      "TEST",
+      "XCHG"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does XOR EAX, EAX do?",
+    "correct": "Sets EAX to zero",
+    "wrong": [
+      "Doubles EAX",
+      "Copies EAX to memory",
+      "Inverts EAX"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which register is the usual counter for the LOOP instruction in 32-bit x86?",
+    "correct": "ECX",
+    "wrong": [
+      "EDX",
+      "ESI",
+      "EBP"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What are the stages of the basic instruction cycle?",
+    "correct": "Fetch, decode, execute",
+    "wrong": [
+      "Read, print, stop",
+      "Load, link, run",
+      "Push, pop, call"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What are the lower and upper halves of AX called?",
+    "correct": "AL and AH",
+    "wrong": [
+      "AX1 and AX2",
+      "EL and EH",
+      "BL and BH"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which instruction calls a procedure and saves the return address?",
+    "correct": "CALL",
+    "wrong": [
+      "JMP",
+      "RET",
+      "INT"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is stored first in little-endian order?",
+    "correct": "The least significant byte",
+    "wrong": [
+      "The most significant byte",
+      "The sign bit",
+      "The largest byte"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "After a 32-bit MUL by a register, where is the 64-bit result?",
+    "correct": "EDX:EAX",
+    "wrong": [
+      "EAX:EBX",
+      "ECX:EDX",
+      "ESI:EDI"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the 8-bit two's complement form of −5?",
+    "correct": "11111011",
+    "wrong": [
+      "10000101",
+      "11111010",
+      "00000101"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which jump is used after CMP for a signed \"greater than\"?",
+    "correct": "JG",
+    "wrong": [
+      "JA",
+      "JB",
+      "JC"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does SHL EAX, 3 do to an unsigned value, ignoring overflow?",
+    "correct": "Multiplies it by 8",
+    "wrong": [
+      "Multiplies it by 3",
+      "Divides it by 8",
+      "Adds 3 to it"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which hazard happens when an instruction needs a result that is not ready?",
+    "correct": "Data hazard",
+    "wrong": [
+      "Control hazard",
+      "Structural hazard",
+      "Power hazard"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does LEA load?",
+    "correct": "The computed address",
+    "wrong": [
+      "The value at the address",
+      "The flags register",
+      "The stack contents"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "In a direct-mapped cache, how many places can a memory block go?",
+    "correct": "Exactly one",
+    "wrong": [
+      "Any place",
+      "Two",
+      "Four"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the 8086 physical address for segment 1234h and offset 0010h?",
+    "correct": "12350h",
+    "wrong": [
+      "12340h",
+      "01244h",
+      "13340h"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which instruction sign-extends EAX into EDX before IDIV?",
+    "correct": "CDQ",
+    "wrong": [
+      "CBW",
+      "NOP",
+      "NEG"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which flag shows signed overflow?",
+    "correct": "OF",
+    "wrong": [
+      "CF",
+      "ZF",
+      "PF"
+    ]
+  }
+]

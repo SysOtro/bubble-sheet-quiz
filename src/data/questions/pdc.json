@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What is parallel computing?",
+    "correct": "Using several processors at the same time",
+    "wrong": [
+      "Running one task after another",
+      "Storing data in several files",
+      "Writing one program in two languages"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a distributed system?",
+    "correct": "Networked computers working together",
+    "wrong": [
+      "One computer with a large disk",
+      "A program with many functions",
+      "A processor with one core"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a multicore processor contain?",
+    "correct": "Several processing units on one chip",
+    "wrong": [
+      "Several hard disks",
+      "Several operating systems",
+      "Several power supplies"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does MPI stand for?",
+    "correct": "Message Passing Interface",
+    "wrong": [
+      "Multiple Process Integration",
+      "Memory Parallel Instruction",
+      "Main Processor Input"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does speedup compare?",
+    "correct": "Serial time with parallel time",
+    "wrong": [
+      "Memory size with disk size",
+      "Clock speed with voltage",
+      "Upload rate with download rate"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a thread?",
+    "correct": "A path of execution inside a process",
+    "wrong": [
+      "A cable between two computers",
+      "A type of hard disk",
+      "A copy of the operating system"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a race condition?",
+    "correct": "A result that depends on timing",
+    "wrong": [
+      "A processor running too fast",
+      "A network with high bandwidth",
+      "A program with no loops"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does a lock (mutex) provide?",
+    "correct": "Mutual exclusion",
+    "wrong": [
+      "Faster memory",
+      "Message encryption",
+      "Load balancing"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which device is widely used for massively parallel computation?",
+    "correct": "GPU",
+    "wrong": [
+      "Modem",
+      "Router",
+      "Scanner"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is latency?",
+    "correct": "The delay before data arrives",
+    "wrong": [
+      "The amount of data stored",
+      "The number of processors",
+      "The size of a message"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What limits speedup according to Amdahl's law?",
+    "correct": "The serial part of the program",
+    "wrong": [
+      "The number of users",
+      "The size of the hard disk",
+      "The programming language"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "In Flynn's taxonomy, what does SIMD stand for?",
+    "correct": "Single Instruction, Multiple Data",
+    "wrong": [
+      "Single Input, Many Devices",
+      "Several Instructions, Main Data",
+      "Serial Instruction, Memory Data"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which model does OpenMP mainly target?",
+    "correct": "Shared memory",
+    "wrong": [
+      "Message passing over a network",
+      "Client and server",
+      "Peer to peer"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which MPI function returns the ID of the calling process?",
+    "correct": "MPI_Comm_rank",
+    "wrong": [
+      "MPI_Comm_size",
+      "MPI_Send",
+      "MPI_Init"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How is parallel efficiency calculated?",
+    "correct": "Speedup divided by number of processors",
+    "wrong": [
+      "Processors divided by speedup",
+      "Serial time plus parallel time",
+      "Processors times clock speed"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which condition is needed for a deadlock?",
+    "correct": "Circular wait",
+    "wrong": [
+      "Fast processors",
+      "Shared network cable",
+      "Equal thread priority"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is load balancing?",
+    "correct": "Spreading work evenly across processors",
+    "wrong": [
+      "Reducing the voltage of a processor",
+      "Copying data to every disk",
+      "Running all work on one node"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does an MPI broadcast do?",
+    "correct": "Sends one process's data to all others",
+    "wrong": [
+      "Collects data from all into one",
+      "Stops every process",
+      "Sends data to one neighbour only"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does a barrier do?",
+    "correct": "Makes threads wait until all arrive",
+    "wrong": [
+      "Ends the slowest thread",
+      "Encrypts shared data",
+      "Gives one thread priority"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does the CAP theorem cover?",
+    "correct": "Consistency, availability, partition tolerance",
+    "wrong": [
+      "Caching, access, performance",
+      "Concurrency, atomicity, parallelism",
+      "Capacity, addressing, protocols"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "If 90% of a program is parallel, what is its maximum speedup under Amdahl's law?",
+    "correct": "10",
+    "wrong": [
+      "9",
+      "90",
+      "Unlimited"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does Gustafson's law assume grows with the number of processors?",
+    "correct": "The problem size",
+    "wrong": [
+      "The serial fraction",
+      "The clock speed",
+      "The message delay"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is false sharing?",
+    "correct": "Threads changing different data on one cache line",
+    "wrong": [
+      "Two processes sharing the same ID",
+      "A message sent to the wrong node",
+      "A lock that is never released"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does Lamport's logical clock provide?",
+    "correct": "An ordering of events",
+    "wrong": [
+      "The exact physical time",
+      "The network bandwidth",
+      "The processor temperature"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which protocol is designed to reach consensus among nodes?",
+    "correct": "Raft",
+    "wrong": [
+      "FTP",
+      "ARP",
+      "SMTP"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is a weakness of two-phase commit?",
+    "correct": "It can block if the coordinator fails",
+    "wrong": [
+      "It works with only two nodes",
+      "It cannot abort a transaction",
+      "It needs shared memory"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "How many nodes are needed to tolerate f Byzantine faults in classic protocols?",
+    "correct": "3f + 1",
+    "wrong": [
+      "f + 1",
+      "2f",
+      "f²"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does a NUMA system have?",
+    "correct": "Memory access time that depends on location",
+    "wrong": [
+      "No main memory at all",
+      "One processor and many disks",
+      "The same delay to all memory"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does MPI_Reduce do?",
+    "correct": "Combines values from all processes into one",
+    "wrong": [
+      "Lowers the number of processes",
+      "Compresses messages before sending",
+      "Splits an array among processes"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does eventual consistency promise?",
+    "correct": "Replicas agree if updates stop",
+    "wrong": [
+      "Every read returns the newest write",
+      "Writes are never lost or delayed",
+      "All nodes share one clock"
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What is a class?",
+    "correct": "A blueprint for objects",
+    "wrong": [
+      "A running program",
+      "A single variable",
+      "A type of loop"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is an object?",
+    "correct": "An instance of a class",
+    "wrong": [
+      "A keyword in a language",
+      "A comment in code",
+      "A file on disk"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is encapsulation?",
+    "correct": "Bundling data with methods and limiting access",
+    "wrong": [
+      "Making many copies of a class",
+      "Running methods in parallel",
+      "Turning code into machine language"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does inheritance allow?",
+    "correct": "A class to reuse another class's members",
+    "wrong": [
+      "A method to run faster",
+      "A variable to change type",
+      "A program to skip errors"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which special method runs when an object is created?",
+    "correct": "Constructor",
+    "wrong": [
+      "Destructor",
+      "Iterator",
+      "Operator"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which access level allows use only inside the same class?",
+    "correct": "Private",
+    "wrong": [
+      "Public",
+      "Protected",
+      "Global"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does \"polymorphism\" literally mean?",
+    "correct": "Many forms",
+    "wrong": [
+      "One form",
+      "Hidden data",
+      "Fast change"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is a class called when others inherit from it?",
+    "correct": "Base class",
+    "wrong": [
+      "Derived class",
+      "Inner class",
+      "Final class"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does abstraction do?",
+    "correct": "Hides details and shows essentials",
+    "wrong": [
+      "Shows every detail",
+      "Copies all the data",
+      "Deletes unused code"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which relationship does inheritance model?",
+    "correct": "\"is a\"",
+    "wrong": [
+      "\"has a\"",
+      "\"uses a\"",
+      "\"knows a\""
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is method overloading?",
+    "correct": "Same name with different parameters",
+    "wrong": [
+      "Same name and parameters in a subclass",
+      "A method that calls itself",
+      "A method with no body"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is method overriding?",
+    "correct": "A subclass redefining an inherited method",
+    "wrong": [
+      "Two methods with different names",
+      "Calling a method too often",
+      "Hiding a variable in a loop"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What can you not do with an abstract class?",
+    "correct": "Create an object of it directly",
+    "wrong": [
+      "Inherit from it",
+      "Give it methods",
+      "Give it a constructor"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How many copies of a static variable exist for a class?",
+    "correct": "One, shared by all objects",
+    "wrong": [
+      "One for each object",
+      "One for each method",
+      "None"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which C++ keyword enables run-time polymorphism for a method?",
+    "correct": "virtual",
+    "wrong": [
+      "static",
+      "inline",
+      "const"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does \"this\" refer to?",
+    "correct": "The current object",
+    "wrong": [
+      "The parent class",
+      "The main function",
+      "The last variable used"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which relationship does composition model?",
+    "correct": "\"has a\"",
+    "wrong": [
+      "\"is a\"",
+      "\"acts like a\"",
+      "\"same as\""
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "In Java, how many classes can a class extend directly?",
+    "correct": "One",
+    "wrong": [
+      "Two",
+      "Any number",
+      "None"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does the Java keyword \"final\" prevent on a class?",
+    "correct": "Inheritance",
+    "wrong": [
+      "Object creation",
+      "Method calls",
+      "Compilation"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which access level allows use in subclasses but not everywhere?",
+    "correct": "Protected",
+    "wrong": [
+      "Private",
+      "Public",
+      "External"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the diamond problem related to?",
+    "correct": "Multiple inheritance",
+    "wrong": [
+      "Operator overloading",
+      "Garbage collection",
+      "Exception handling"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Why should a C++ base class used polymorphically have a virtual destructor?",
+    "correct": "So derived destructors run on delete",
+    "wrong": [
+      "So the object uses less memory",
+      "So constructors can be inherited",
+      "So the class becomes abstract"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the Liskov substitution principle say?",
+    "correct": "Subtypes must be usable in place of base types",
+    "wrong": [
+      "Classes should have many duties",
+      "Interfaces should be as large as possible",
+      "Objects should never be copied"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the \"S\" in SOLID stand for?",
+    "correct": "Single responsibility",
+    "wrong": [
+      "Static reference",
+      "Shared resource",
+      "Simple relation"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which pattern ensures a class has only one instance?",
+    "correct": "Singleton",
+    "wrong": [
+      "Observer",
+      "Factory method",
+      "Adapter"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What makes a C++ class abstract?",
+    "correct": "At least one pure virtual function",
+    "wrong": [
+      "At least one private member",
+      "A missing constructor",
+      "A static variable"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is a shallow copy?",
+    "correct": "A copy that shares referenced data",
+    "wrong": [
+      "A copy of every nested object",
+      "A copy without any methods",
+      "A copy made at compile time"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which pattern notifies many objects when one changes?",
+    "correct": "Observer",
+    "wrong": [
+      "Singleton",
+      "Builder",
+      "Decorator"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "When is an overloaded method chosen in Java?",
+    "correct": "At compile time",
+    "wrong": [
+      "At run time",
+      "At garbage collection",
+      "At installation"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does the open/closed principle recommend?",
+    "correct": "Open for extension, closed for modification",
+    "wrong": [
+      "Open files, then close them",
+      "Public data, private methods",
+      "Open source code only"
+    ]
+  }
+]

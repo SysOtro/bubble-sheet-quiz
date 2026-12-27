@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What does numerical computing mainly provide?",
+    "correct": "Approximate solutions to mathematical problems",
+    "wrong": [
+      "Exact symbolic proofs",
+      "Computer network designs",
+      "Database reports"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is absolute error?",
+    "correct": "|true value − approximate value|",
+    "wrong": [
+      "True value × approximate value",
+      "True value + approximate value",
+      "Approximate value ÷ 100"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the bisection method used for?",
+    "correct": "Finding roots of equations",
+    "wrong": [
+      "Sorting numbers",
+      "Multiplying matrices",
+      "Drawing graphs"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does the bisection method do to the interval at each step?",
+    "correct": "Halves it",
+    "wrong": [
+      "Doubles it",
+      "Squares it",
+      "Leaves it the same"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which error comes from storing numbers with limited digits?",
+    "correct": "Round-off error",
+    "wrong": [
+      "Truncation error",
+      "Syntax error",
+      "Human error"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is interpolation?",
+    "correct": "Estimating values between known points",
+    "wrong": [
+      "Finding the largest value",
+      "Removing known points",
+      "Solving for time only"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is the trapezoidal rule used for?",
+    "correct": "Numerical integration",
+    "wrong": [
+      "Root finding",
+      "Matrix inversion",
+      "Random numbers"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which method solves systems of linear equations?",
+    "correct": "Gaussian elimination",
+    "wrong": [
+      "Bisection",
+      "Trapezoidal rule",
+      "Euler's method"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is Euler's method used for?",
+    "correct": "Solving differential equations",
+    "wrong": [
+      "Sorting arrays",
+      "Finding averages",
+      "Counting digits"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is an iterative method?",
+    "correct": "One that improves a guess repeatedly",
+    "wrong": [
+      "One that gives the answer in one step",
+      "One that never uses numbers",
+      "One that works only on paper"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the Newton-Raphson formula?",
+    "correct": "x − f(x)/f′(x)",
+    "wrong": [
+      "x + f(x)·f′(x)",
+      "f(x)/x",
+      "x − f′(x)/f(x)"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What must be true for bisection to start on [a, b] with f continuous?",
+    "correct": "f(a) and f(b) have opposite signs",
+    "wrong": [
+      "f(a) and f(b) are equal",
+      "f(a) and f(b) are both positive",
+      "a and b are integers"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How is relative error found?",
+    "correct": "Absolute error divided by the true value",
+    "wrong": [
+      "True value divided by absolute error",
+      "Absolute error times the true value",
+      "True value minus one"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which method approximates the derivative in Newton's method using two points?",
+    "correct": "Secant method",
+    "wrong": [
+      "Bisection method",
+      "Simpson's rule",
+      "Jacobi method"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does Simpson's 1/3 rule fit through the points?",
+    "correct": "Parabolas",
+    "wrong": [
+      "Straight lines",
+      "Circles",
+      "Exponential curves"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What must be true of the number of intervals in Simpson's 1/3 rule?",
+    "correct": "It is even",
+    "wrong": [
+      "It is odd",
+      "It is prime",
+      "It is a multiple of 3"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which error comes from cutting off an infinite series?",
+    "correct": "Truncation error",
+    "wrong": [
+      "Round-off error",
+      "Relative error",
+      "Input error"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What degree polynomial, at most, passes through n + 1 points with distinct x values?",
+    "correct": "n",
+    "wrong": [
+      "n + 1",
+      "2n",
+      "n²"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "How does Gauss-Seidel differ from Jacobi?",
+    "correct": "It uses new values as soon as they are found",
+    "wrong": [
+      "It needs no starting guess",
+      "It works only for 2 equations",
+      "It never converges"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does LU decomposition produce?",
+    "correct": "Lower and upper triangular matrices",
+    "wrong": [
+      "Two diagonal matrices",
+      "Long and unit vectors",
+      "Two equal matrices"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the order of convergence of Newton-Raphson near a simple root?",
+    "correct": "2",
+    "wrong": [
+      "1",
+      "1.5",
+      "3"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the global error of Euler's method with step h?",
+    "correct": "O(h)",
+    "wrong": [
+      "O(h²)",
+      "O(h³)",
+      "O(h⁴)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the global error of the classical fourth-order Runge-Kutta method?",
+    "correct": "O(h⁴)",
+    "wrong": [
+      "O(h²)",
+      "O(h)",
+      "O(h⁵)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What condition guarantees convergence of Jacobi and Gauss-Seidel?",
+    "correct": "Strict diagonal dominance",
+    "wrong": [
+      "A zero diagonal",
+      "More unknowns than equations",
+      "A negative determinant"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the approximate order of convergence of the secant method?",
+    "correct": "1.618",
+    "wrong": [
+      "1",
+      "2",
+      "2.718"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Why is partial pivoting used in Gaussian elimination?",
+    "correct": "To reduce round-off error",
+    "wrong": [
+      "To avoid back substitution",
+      "To make the matrix symmetric",
+      "To skip some equations"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does a large condition number mean?",
+    "correct": "Small input changes can cause large output changes",
+    "wrong": [
+      "The matrix has many rows",
+      "The solution is always zero",
+      "The method needs no iterations"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is Runge's phenomenon?",
+    "correct": "Oscillation near the ends in high-degree interpolation",
+    "wrong": [
+      "Slow convergence of bisection",
+      "Division by zero in Newton's method",
+      "Loss of memory in long loops"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is the global error of the composite Simpson's 1/3 rule?",
+    "correct": "O(h⁴)",
+    "wrong": [
+      "O(h²)",
+      "O(h)",
+      "O(h³)"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What is loss of significance?",
+    "correct": "Losing accurate digits when subtracting close numbers",
+    "wrong": [
+      "Rounding a number up by one",
+      "Using too many iterations",
+      "Choosing a small starting guess"
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "Which company develops Android?",
+    "correct": "Google",
+    "wrong": [
+      "Apple",
+      "Microsoft",
+      "Nokia"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which company develops iOS?",
+    "correct": "Apple",
+    "wrong": [
+      "Google",
+      "Samsung",
+      "Huawei"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which language does Google recommend for new Android apps?",
+    "correct": "Kotlin",
+    "wrong": [
+      "Swift",
+      "PHP",
+      "Ruby"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which language does Apple recommend for new iOS apps?",
+    "correct": "Swift",
+    "wrong": [
+      "Kotlin",
+      "C#",
+      "Python"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which tool is the official IDE for Android?",
+    "correct": "Android Studio",
+    "wrong": [
+      "Xcode",
+      "Eclipse",
+      "NetBeans"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which tool is the official IDE for iOS apps?",
+    "correct": "Xcode",
+    "wrong": [
+      "Android Studio",
+      "Visual Basic",
+      "PyCharm"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which framework from Meta builds mobile apps with JavaScript?",
+    "correct": "React Native",
+    "wrong": [
+      "Flutter",
+      "Laravel",
+      "Django"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which language does Flutter use?",
+    "correct": "Dart",
+    "wrong": [
+      "Java",
+      "Swift",
+      "Go"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "What is an emulator used for?",
+    "correct": "Running a virtual phone on a computer",
+    "wrong": [
+      "Publishing apps to users",
+      "Designing app icons",
+      "Charging a phone"
+    ]
+  },
+  {
+    "difficulty": "easy",
+    "question": "Where are most Android apps published?",
+    "correct": "Google Play",
+    "wrong": [
+      "App Store",
+      "npm",
+      "GitHub Pages"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which file declares an Android app's components and permissions?",
+    "correct": "AndroidManifest.xml",
+    "wrong": [
+      "build.log",
+      "MainActivity.kt",
+      "styles.css"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which Android method is called when an activity is first created?",
+    "correct": "onCreate()",
+    "wrong": [
+      "onStop()",
+      "onPause()",
+      "onDestroy()"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is an Intent used for in Android?",
+    "correct": "Requesting an action from a component",
+    "wrong": [
+      "Storing large images",
+      "Drawing a button",
+      "Compiling code"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is the publishing format required for new apps on Google Play?",
+    "correct": "Android App Bundle",
+    "wrong": [
+      "ZIP file",
+      "EXE file",
+      "IPA file"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What are the building blocks of a Flutter interface called?",
+    "correct": "Widgets",
+    "wrong": [
+      "Fragments",
+      "Servlets",
+      "Beans"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which React Native component shows long lists efficiently?",
+    "correct": "FlatList",
+    "wrong": [
+      "View",
+      "Text",
+      "Image"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which Android view reuses item views for long lists?",
+    "correct": "RecyclerView",
+    "wrong": [
+      "TextView",
+      "ImageView",
+      "ScrollView"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What is a cross-platform framework's main benefit?",
+    "correct": "One codebase for several platforms",
+    "wrong": [
+      "No need for testing",
+      "Free app store accounts",
+      "Apps that need no storage"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which unit should be used for text size in Android XML layouts?",
+    "correct": "sp",
+    "wrong": [
+      "px",
+      "in",
+      "pt"
+    ]
+  },
+  {
+    "difficulty": "medium",
+    "question": "What does Flutter's hot reload do?",
+    "correct": "Shows code changes without a full restart",
+    "wrong": [
+      "Restarts the phone",
+      "Deletes the app's cache",
+      "Publishes the app"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which library is Android's recommended layer over SQLite?",
+    "correct": "Room",
+    "wrong": [
+      "Retrofit",
+      "Glide",
+      "Dagger"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What happens by default to an Android activity when the screen rotates?",
+    "correct": "It is destroyed and recreated",
+    "wrong": [
+      "It continues unchanged",
+      "It is uninstalled",
+      "It moves to the background"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which class keeps UI data across configuration changes?",
+    "correct": "ViewModel",
+    "wrong": [
+      "Toast",
+      "Bundle only",
+      "Adapter"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What can cause an \"Application Not Responding\" error?",
+    "correct": "Blocking the main thread",
+    "wrong": [
+      "Using too many colours",
+      "Having a long app name",
+      "Using vector icons"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which Android tool suits deferrable background work that must finish?",
+    "correct": "WorkManager",
+    "wrong": [
+      "Toast",
+      "Intent filter",
+      "LayoutInflater"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which modern toolkit builds Android interfaces in Kotlin code?",
+    "correct": "Jetpack Compose",
+    "wrong": [
+      "SwiftUI",
+      "Bootstrap",
+      "Tkinter"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which method must a Flutter StatefulWidget call to redraw after a change?",
+    "correct": "setState()",
+    "wrong": [
+      "render()",
+      "refresh()",
+      "onCreate()"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "What does Apple's ARC manage?",
+    "correct": "Object memory",
+    "wrong": [
+      "Network requests",
+      "App permissions",
+      "Screen rotation"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which service does Google provide for push notifications?",
+    "correct": "Firebase Cloud Messaging",
+    "wrong": [
+      "Google Analytics",
+      "Cloud Storage",
+      "Google Fonts"
+    ]
+  },
+  {
+    "difficulty": "hard",
+    "question": "From which Android version must apps request dangerous permissions at run time?",
+    "correct": "Android 6.0",
+    "wrong": [
+      "Android 2.3",
+      "Android 4.0",
+      "Android 12"
+    ]
+  }
+]
